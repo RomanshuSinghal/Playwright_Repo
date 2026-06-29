@@ -30,5 +30,6 @@ export class CartPage {
     async verifyEmptyCartText(){
         const EmptyCartText=await this.EmptyCartText.textContent();
         test.expect(EmptyCartText).toEqual('Cart is empty!');
+        console.log("Hi i am Here");
     }
 }

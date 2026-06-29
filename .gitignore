@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Playwright artifacts
+playwright-report/
+allure-report/
+allure-results/
+
+# Test output media
+**/*.png
+**/*.webm
+**/*.mp4
+
+# Generated test data
+tests/testdata/SigupData.generated.json
+
+

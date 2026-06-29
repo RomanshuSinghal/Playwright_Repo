@@ -7,7 +7,6 @@ test.describe('Login Page UI Element Visibility', () => {
     const homePageLinkColor = await dashboardPage.verifyHomePageLinkOrangeColor();
     expect(homePageLinkColor).toBe('rgb(255, 165, 0)');
     const brandName=await dashboardPage.getBrandName();
-    console.log(brandName);
     const brandLocators = await dashboardPage.getBrandLocators();
     console.log(brandLocators);
     //await dashboardPage.clickAllBrandLocators()
