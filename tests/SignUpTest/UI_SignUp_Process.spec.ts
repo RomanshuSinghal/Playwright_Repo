@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import { signupData } from '../testdata/SigupData';
 import { LoginPage } from '../../pageObjects/LoginPage';
 import { SignUpPage } from '../../pageObjects/SignUpPage';
-import { AccountCreatedPage } from '../../pageObjects/accountCreatedPage';
+import { AccountCreatedPage } from '../../pageObjects/AccountCreatedPage';
 
 test.describe('Login Page UI Signup Process', () => {
     test('Verify Signup Process', async ({ page }) => {
