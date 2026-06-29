@@ -39,9 +39,15 @@ export class SignUpPage {
         this.createAccountButton = page.locator("button[data-qa='create-account']");
     }
 
+    async waitForSignUpText(timeout: number = 30000) {
+        await this.signupText.waitFor({ state: 'visible', timeout });
+    }
+
+
     signUpTextIsVisible() {
         return this.signupText.isVisible();
     }
+
 
     fillSignupPassword(password: string) {
         return this.signupPassword.fill(password);

@@ -39,7 +39,7 @@ test.describe('Cart Product Added', () => {
         const productNames =await dashboardPage.getAllProductNames();
         console.log('Product Names:', productNames);
         await dashboardPage.clickonCartButtonByProductName('Stylish Dress');
-        await page.waitForTimeout(2000);
+        await page.waitForTimeout(5000);
         const cartModalText = await dashboardPage.getCartAddedModalText();
         test.expect(cartModalText).toBeTruthy();
         await dashboardPage.clickOnCartAddedModalContinueButton();
