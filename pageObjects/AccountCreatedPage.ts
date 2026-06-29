@@ -12,7 +12,6 @@ export class AccountCreatedPage {
         this.accountCreatedText = page.locator("h2:has-text('Account Created!')");
         this.continueButton = page.locator("a[data-qa='continue-button']");
     }
-
     async verifyAccountCreatedText() {
         await this.pageLoadUtil.waitForElementWithRetry("h2:has-text('Account Created!')");
         return await this.accountCreatedText.isVisible();
