@@ -1,0 +1,17 @@
+{
+    "validUser": {
+        "username": "testuser",
+        "email": "testuser@example.com",
+        "password": "TestPassword123",
+        "firstName": "Test",
+        "lastName": "User",
+        "company": "Test Company",
+        "address": "123 Test St",
+        "city": "Test City",
+        "state": "Test State",
+        "zip": "12345",
+        "MobileNumber": "1234567890"
+  
+
+}
+}

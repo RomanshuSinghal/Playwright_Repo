@@ -1,0 +1,20 @@
+[
+  'Polo',
+  'H&M',
+  'Madame',
+  'Mast&Harbour',
+  'Babyhug',
+  'AllenSollyJunior',
+  'KookieKids',
+  'Biba'
+]
+[
+  locator('.brands-name ul li').first().locator('a'),
+  locator('.brands-name ul li').nth(1).locator('a'),
+  locator('.brands-name ul li').nth(2).locator('a'),
+  locator('.brands-name ul li').nth(3).locator('a'),
+  locator('.brands-name ul li').nth(4).locator('a'),
+  locator('.brands-name ul li').nth(5).locator('a'),
+  locator('.brands-name ul li').nth(6).locator('a'),
+  locator('.brands-name ul li').nth(7).locator('a')
+]

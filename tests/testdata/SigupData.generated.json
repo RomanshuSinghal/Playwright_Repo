@@ -1,0 +1,17 @@
+{
+  "validUser": {
+    "title": "Mrs",
+    "username": "Iva Nikolaus",
+    "email": "TestUser1782492323962303@gmail.com",
+    "password": "Test@1234",
+    "firstName": "Maryann",
+    "lastName": "Keeling",
+    "company": "Crist, Monahan and Predovic",
+    "address": "97692 Windermere Road\nSouth Salvatore\nNew Hampshire\n52109-0906",
+    "city": "West Coralie",
+    "state": "Oklahoma",
+    "zip": "62879-4537",
+    "MobileNumber": "(716) 436-7764 x11271",
+    "dob": "07/12/1996"
+  }
+}

@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","9613","Verify Signup Process","chromium","2026-06-26","passed","2026-06-26","Login Page UI Signup Process","SignUpTest/UI_SignUp_Process.spec.ts","",""
+"","17258","Verify Cart Product Added","chromium","2026-06-26","passed","2026-06-26","Cart Product Added","DashboardTest/UI_Cart_Product_Added.spec.ts","",""
+"","6562","Verify Login Page UI Elements Visibility","chromium","2026-06-26","passed","2026-06-26","Login Page UI Element Visibility","LoginPageTest/UI_Login_Process.spec.ts","",""
+"","8336","Verify Login Page UI Elements Visibility","chromium","2026-06-26","passed","2026-06-26","Login Page UI Element Visibility","DashboardTest/UI_Brand_Verification.spec.ts","",""
+"","4436","Verify Login Page UI Elements Visibility","chromium","2026-06-26","passed","2026-06-26","Login Page UI Element Visibility","LoginPageTest/UI_All_Element_Visibilty.spec.ts","",""
+"","7774","should be logged in before test starts","chromium","2026-06-26","passed","2026-06-26","Login Process using base login fixture","LoginPageTest/UI_Login_Process_Base.spec.ts","",""

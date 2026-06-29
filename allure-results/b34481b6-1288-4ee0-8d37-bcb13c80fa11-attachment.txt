@@ -1,0 +1,54 @@
+[
+  ' (6)Polo',
+  ' (5)H&M',
+  ' (5)Madame',
+  ' (3)Mast & Harbour',
+  ' (4)Babyhug',
+  ' (3)Allen Solly Junior',
+  ' (3)Kookie Kids',
+  ' (5)Biba'
+]
+[
+  {
+    brandName: ' (6)Polo',
+    locator: locator('.brands-name ul li').first().locator('a')
+  },
+  {
+    brandName: ' (5)H&M',
+    locator: locator('.brands-name ul li').nth(1).locator('a')
+  },
+  {
+    brandName: ' (5)Madame',
+    locator: locator('.brands-name ul li').nth(2).locator('a')
+  },
+  {
+    brandName: ' (3)Mast & Harbour',
+    locator: locator('.brands-name ul li').nth(3).locator('a')
+  },
+  {
+    brandName: ' (4)Babyhug',
+    locator: locator('.brands-name ul li').nth(4).locator('a')
+  },
+  {
+    brandName: ' (3)Allen Solly Junior',
+    locator: locator('.brands-name ul li').nth(5).locator('a')
+  },
+  {
+    brandName: ' (3)Kookie Kids',
+    locator: locator('.brands-name ul li').nth(6).locator('a')
+  },
+  {
+    brandName: ' (5)Biba',
+    locator: locator('.brands-name ul li').nth(7).locator('a')
+  }
+]
+[
+  ' (6)Polo',
+  ' (5)H&M',
+  ' (5)Madame',
+  ' (3)Mast & Harbour',
+  ' (4)Babyhug',
+  ' (3)Allen Solly Junior',
+  ' (3)Kookie Kids',
+  ' (5)Biba'
+]

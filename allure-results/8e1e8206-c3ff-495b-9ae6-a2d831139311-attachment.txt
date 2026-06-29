@@ -1,0 +1,20 @@
+[
+  'Polo',
+  'H&M',
+  'Madame',
+  'Mast&Harbour',
+  'Babyhug',
+  'AllenSollyJunior',
+  'KookieKids',
+  'Biba'
+]
+[
+  'Polo',
+  'H&M',
+  'Madame',
+  'Mast&Harbour',
+  'Babyhug',
+  'AllenSollyJunior',
+  'KookieKids',
+  'Biba'
+]
