@@ -19,5 +19,5 @@ export function readExcel(filePath: string, sheetName: string) {
         CVC: row.cvc || row.CVC || '',
         ExpMonth: row.expiryMonth || row.ExpMonth || '',
         ExpYear: row.expiryYear || row.ExpYear || ''
-    }));
+}));
 }
