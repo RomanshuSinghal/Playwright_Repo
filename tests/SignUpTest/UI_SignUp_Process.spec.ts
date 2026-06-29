@@ -6,7 +6,6 @@ import { AccountCreatedPage } from '../../pageObjects/AccountCreatedPage';
 
 test.describe('Login Page UI Signup Process', () => {
     test('Verify Signup Process', async ({ page }) => {
-
         const validUser = signupData.validUser;
         const [day, month, year] = validUser.dob.split('/');
          const email_user=validUser.email;
