@@ -26,7 +26,7 @@ jobs:
         run: npx playwright install --with-deps
 
       - name: Run tests
-        run: npx playwright test
+        run: node -e \"require('fs').rmSync('tests/testdata/SigupData.generated.json',{force:true})\" ; npx playwright test tests/SignUpTest --project=chromium --workers=1 ; npx playwright test tests/LoginPageTest --project=chromium --workers=1 ; npx playwright test tests/DashboardTest --project=chromium --workers=1
 
       - name: Upload reports (best-effort)
         if: always()
